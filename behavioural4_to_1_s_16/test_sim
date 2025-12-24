@@ -1,0 +1,108 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\Users\Owner\iverilog\lib\ivl\va_math.vpi";
+S_000001835d0fc8b0 .scope module, "test_4to1_behav_16to1_struct" "test_4to1_behav_16to1_struct" 2 1;
+ .timescale 0 0;
+v000001835d0fb220_0 .var "A", 15 0;
+v000001835d0fa460_0 .net "F", 0 0, L_000001835d157f40;  1 drivers
+v000001835d0fa5a0_0 .var "S", 3 0;
+S_000001835cdddbd0 .scope module, "M" "mux_16_to_1_struct" 2 6, 3 1 0, S_000001835d0fc8b0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "in";
+    .port_info 1 /INPUT 4 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0faaa0_0 .net "in", 15 0, v000001835d0fb220_0;  1 drivers
+v000001835d0fa3c0_0 .net "out", 0 0, L_000001835d157f40;  alias, 1 drivers
+v000001835d0fab40_0 .net "sel", 3 0, v000001835d0fa5a0_0;  1 drivers
+v000001835d0fb180_0 .net "t", 3 0, L_000001835d156780;  1 drivers
+L_000001835d156dc0 .part v000001835d0fb220_0, 0, 4;
+L_000001835d1568c0 .part v000001835d0fa5a0_0, 0, 2;
+L_000001835d157b80 .part v000001835d0fb220_0, 4, 4;
+L_000001835d156fa0 .part v000001835d0fa5a0_0, 0, 2;
+L_000001835d157ea0 .part v000001835d0fb220_0, 8, 4;
+L_000001835d1565a0 .part v000001835d0fa5a0_0, 0, 2;
+L_000001835d156960 .part v000001835d0fb220_0, 12, 4;
+L_000001835d157900 .part v000001835d0fa5a0_0, 0, 2;
+L_000001835d156780 .concat8 [ 1 1 1 1], L_000001835d0fa780, L_000001835d156b40, L_000001835d156c80, L_000001835d157e00;
+L_000001835d157040 .part v000001835d0fa5a0_0, 2, 2;
+S_000001835cdddd60 .scope module, "M0" "mux4_to_1_behav" 3 12, 4 1 0, S_000001835cdddbd0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "inp";
+    .port_info 1 /INPUT 2 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0fabe0_0 .net "inp", 3 0, L_000001835d156dc0;  1 drivers
+v000001835d0fac80_0 .net "out", 0 0, L_000001835d0fa780;  1 drivers
+v000001835d0fb0e0_0 .net "sel", 1 0, L_000001835d1568c0;  1 drivers
+L_000001835d0fa780 .part/v L_000001835d156dc0, L_000001835d1568c0, 1;
+S_000001835d0d2720 .scope module, "M1" "mux4_to_1_behav" 3 13, 4 1 0, S_000001835cdddbd0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "inp";
+    .port_info 1 /INPUT 2 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0fadc0_0 .net "inp", 3 0, L_000001835d157b80;  1 drivers
+v000001835d0fad20_0 .net "out", 0 0, L_000001835d156b40;  1 drivers
+v000001835d0fa820_0 .net "sel", 1 0, L_000001835d156fa0;  1 drivers
+L_000001835d156b40 .part/v L_000001835d157b80, L_000001835d156fa0, 1;
+S_000001835d0d28b0 .scope module, "M2" "mux4_to_1_behav" 3 14, 4 1 0, S_000001835cdddbd0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "inp";
+    .port_info 1 /INPUT 2 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0fae60_0 .net "inp", 3 0, L_000001835d157ea0;  1 drivers
+v000001835d0fa640_0 .net "out", 0 0, L_000001835d156c80;  1 drivers
+v000001835d0fa6e0_0 .net "sel", 1 0, L_000001835d1565a0;  1 drivers
+L_000001835d156c80 .part/v L_000001835d157ea0, L_000001835d1565a0, 1;
+S_000001835d0d2a40 .scope module, "M3" "mux4_to_1_behav" 3 15, 4 1 0, S_000001835cdddbd0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "inp";
+    .port_info 1 /INPUT 2 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0faf00_0 .net "inp", 3 0, L_000001835d156960;  1 drivers
+v000001835d0fb2c0_0 .net "out", 0 0, L_000001835d157e00;  1 drivers
+v000001835d0fa500_0 .net "sel", 1 0, L_000001835d157900;  1 drivers
+L_000001835d157e00 .part/v L_000001835d156960, L_000001835d157900, 1;
+S_000001835d104320 .scope module, "M4" "mux4_to_1_behav" 3 16, 4 1 0, S_000001835cdddbd0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 4 "inp";
+    .port_info 1 /INPUT 2 "sel";
+    .port_info 2 /OUTPUT 1 "out";
+v000001835d0fa8c0_0 .net "inp", 3 0, L_000001835d156780;  alias, 1 drivers
+v000001835d0faa00_0 .net "out", 0 0, L_000001835d157f40;  alias, 1 drivers
+v000001835d0fb040_0 .net "sel", 1 0, L_000001835d157040;  1 drivers
+L_000001835d157f40 .part/v L_000001835d156780, L_000001835d157040, 1;
+    .scope S_000001835d0fc8b0;
+T_0 ;
+    %vpi_call 2 10 "$dumpfile", "4to1_behav_16to1_struct_test.vcd" {0 0 0};
+    %vpi_call 2 11 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001835d0fc8b0 {0 0 0};
+    %vpi_call 2 13 "$monitor", $time, "A = %h, S = %h, F = %b", v000001835d0fb220_0, v000001835d0fa5a0_0, v000001835d0fa460_0 {0 0 0};
+    %delay 5, 0;
+    %pushi/vec4 16138, 0, 16;
+    %store/vec4 v000001835d0fb220_0, 0, 16;
+    %pushi/vec4 0, 0, 4;
+    %store/vec4 v000001835d0fa5a0_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 1, 0, 4;
+    %store/vec4 v000001835d0fa5a0_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 6, 0, 4;
+    %store/vec4 v000001835d0fa5a0_0, 0, 4;
+    %delay 5, 0;
+    %pushi/vec4 12, 0, 4;
+    %store/vec4 v000001835d0fa5a0_0, 0, 4;
+    %delay 5, 0;
+    %vpi_call 2 18 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "test_4to1_behav_16to1_struct.v";
+    "mux_16_to_1_struct.v";
+    "mux4_to_1_behav.v";

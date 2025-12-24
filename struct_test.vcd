@@ -1,0 +1,553 @@
+$date
+	Mon Dec 22 01:37:37 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module struct_test $end
+$var wire 1 ! F $end
+$var reg 16 " A [15:0] $end
+$var reg 4 # S [3:0] $end
+$scope module M $end
+$var wire 16 $ in [15:0] $end
+$var wire 4 % sel [3:0] $end
+$var wire 4 & t [3:0] $end
+$var wire 1 ! out $end
+$scope module M0 $end
+$var wire 4 ' in [3:0] $end
+$var wire 2 ( sel [1:0] $end
+$var wire 2 ) t [1:0] $end
+$var wire 1 * out $end
+$scope module M0 $end
+$var wire 1 + and0 $end
+$var wire 1 , and1 $end
+$var wire 2 - inp [1:0] $end
+$var wire 1 . not_sel $end
+$var wire 1 / out $end
+$var wire 1 0 sel $end
+$upscope $end
+$scope module M1 $end
+$var wire 1 1 and0 $end
+$var wire 1 2 and1 $end
+$var wire 2 3 inp [1:0] $end
+$var wire 1 4 not_sel $end
+$var wire 1 5 out $end
+$var wire 1 6 sel $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 7 and0 $end
+$var wire 1 8 and1 $end
+$var wire 2 9 inp [1:0] $end
+$var wire 1 : not_sel $end
+$var wire 1 * out $end
+$var wire 1 ; sel $end
+$upscope $end
+$upscope $end
+$scope module M1 $end
+$var wire 4 < in [3:0] $end
+$var wire 2 = sel [1:0] $end
+$var wire 2 > t [1:0] $end
+$var wire 1 ? out $end
+$scope module M0 $end
+$var wire 1 @ and0 $end
+$var wire 1 A and1 $end
+$var wire 2 B inp [1:0] $end
+$var wire 1 C not_sel $end
+$var wire 1 D out $end
+$var wire 1 E sel $end
+$upscope $end
+$scope module M1 $end
+$var wire 1 F and0 $end
+$var wire 1 G and1 $end
+$var wire 2 H inp [1:0] $end
+$var wire 1 I not_sel $end
+$var wire 1 J out $end
+$var wire 1 K sel $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 L and0 $end
+$var wire 1 M and1 $end
+$var wire 2 N inp [1:0] $end
+$var wire 1 O not_sel $end
+$var wire 1 ? out $end
+$var wire 1 P sel $end
+$upscope $end
+$upscope $end
+$scope module M2 $end
+$var wire 4 Q in [3:0] $end
+$var wire 2 R sel [1:0] $end
+$var wire 2 S t [1:0] $end
+$var wire 1 T out $end
+$scope module M0 $end
+$var wire 1 U and0 $end
+$var wire 1 V and1 $end
+$var wire 2 W inp [1:0] $end
+$var wire 1 X not_sel $end
+$var wire 1 Y out $end
+$var wire 1 Z sel $end
+$upscope $end
+$scope module M1 $end
+$var wire 1 [ and0 $end
+$var wire 1 \ and1 $end
+$var wire 2 ] inp [1:0] $end
+$var wire 1 ^ not_sel $end
+$var wire 1 _ out $end
+$var wire 1 ` sel $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 a and0 $end
+$var wire 1 b and1 $end
+$var wire 2 c inp [1:0] $end
+$var wire 1 d not_sel $end
+$var wire 1 T out $end
+$var wire 1 e sel $end
+$upscope $end
+$upscope $end
+$scope module M3 $end
+$var wire 4 f in [3:0] $end
+$var wire 2 g sel [1:0] $end
+$var wire 2 h t [1:0] $end
+$var wire 1 i out $end
+$scope module M0 $end
+$var wire 1 j and0 $end
+$var wire 1 k and1 $end
+$var wire 2 l inp [1:0] $end
+$var wire 1 m not_sel $end
+$var wire 1 n out $end
+$var wire 1 o sel $end
+$upscope $end
+$scope module M1 $end
+$var wire 1 p and0 $end
+$var wire 1 q and1 $end
+$var wire 2 r inp [1:0] $end
+$var wire 1 s not_sel $end
+$var wire 1 t out $end
+$var wire 1 u sel $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 v and0 $end
+$var wire 1 w and1 $end
+$var wire 2 x inp [1:0] $end
+$var wire 1 y not_sel $end
+$var wire 1 i out $end
+$var wire 1 z sel $end
+$upscope $end
+$upscope $end
+$scope module M4 $end
+$var wire 4 { in [3:0] $end
+$var wire 2 | sel [1:0] $end
+$var wire 2 } t [1:0] $end
+$var wire 1 ! out $end
+$scope module M0 $end
+$var wire 1 ~ and0 $end
+$var wire 1 !" and1 $end
+$var wire 2 "" inp [1:0] $end
+$var wire 1 #" not_sel $end
+$var wire 1 $" out $end
+$var wire 1 %" sel $end
+$upscope $end
+$scope module M1 $end
+$var wire 1 &" and0 $end
+$var wire 1 '" and1 $end
+$var wire 2 (" inp [1:0] $end
+$var wire 1 )" not_sel $end
+$var wire 1 *" out $end
+$var wire 1 +" sel $end
+$upscope $end
+$scope module M2 $end
+$var wire 1 ," and0 $end
+$var wire 1 -" and1 $end
+$var wire 2 ." inp [1:0] $end
+$var wire 1 /" not_sel $end
+$var wire 1 ! out $end
+$var wire 1 0" sel $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x0"
+x/"
+bx ."
+x-"
+x,"
+x+"
+x*"
+x)"
+bx ("
+x'"
+x&"
+x%"
+x$"
+x#"
+bx ""
+x!"
+x~
+bx }
+bx |
+bx {
+xz
+xy
+bx x
+xw
+xv
+xu
+xt
+xs
+bx r
+xq
+xp
+xo
+xn
+xm
+bx l
+xk
+xj
+xi
+bx h
+bx g
+bx f
+xe
+xd
+bx c
+xb
+xa
+x`
+x_
+x^
+bx ]
+x\
+x[
+xZ
+xY
+xX
+bx W
+xV
+xU
+xT
+bx S
+bx R
+bx Q
+xP
+xO
+bx N
+xM
+xL
+xK
+xJ
+xI
+bx H
+xG
+xF
+xE
+xD
+xC
+bx B
+xA
+x@
+x?
+bx >
+bx =
+bx <
+x;
+x:
+bx 9
+x8
+x7
+x6
+x5
+x4
+bx 3
+x2
+x1
+x0
+x/
+x.
+bx -
+x,
+x+
+x*
+bx )
+bx (
+bx '
+bx &
+bx %
+bx $
+bx #
+bx "
+x!
+$end
+#5
+0!
+0,"
+0$"
+b10 }
+b10 ."
+1*"
+0~
+1&"
+b0 ""
+b11 ("
+0*
+0?
+1T
+b1100 &
+b1100 {
+1i
+07
+0L
+1a
+1v
+0/
+b0 )
+b0 9
+05
+0D
+b0 >
+b0 N
+0J
+1Y
+b11 S
+b11 c
+1_
+1n
+b1 h
+b1 x
+0t
+0+
+01
+0@
+0F
+1U
+1[
+1j
+0p
+1.
+0,
+14
+02
+1:
+08
+1C
+0A
+1I
+0G
+1O
+0M
+1X
+0V
+1^
+0\
+1d
+0b
+1m
+0k
+1s
+0q
+1y
+0w
+1#"
+0!"
+1)"
+0'"
+1/"
+0-"
+00
+06
+0;
+0E
+0K
+0P
+0Z
+0`
+0e
+0o
+0u
+0z
+0%"
+0+"
+00"
+b10 -
+b10 3
+b0 B
+b0 H
+b11 W
+b11 ]
+b11 l
+b0 r
+b0 (
+b0 =
+b0 R
+b0 g
+b0 |
+b1010 '
+b0 <
+b1111 Q
+b11 f
+b0 #
+b0 %
+b11111100001010 "
+b11111100001010 $
+#10
+1!
+1,"
+b11 }
+b11 ."
+1$"
+1~
+b1 ""
+b1101 &
+b1101 {
+1*
+17
+1/
+b11 )
+b11 9
+15
+0U
+0[
+0j
+0.
+1,
+04
+12
+0C
+0I
+0X
+1V
+0^
+1\
+0m
+1k
+0s
+10
+16
+1E
+1K
+1Z
+1`
+1o
+1u
+b1 (
+b1 =
+b1 R
+b1 g
+b1 #
+b1 %
+#15
+0*"
+b0 ""
+0!
+0*
+1T
+0,"
+b1 ("
+b100 &
+b100 {
+0i
+b0 }
+b0 ."
+0$"
+0/
+b0 )
+b0 9
+05
+07
+1U
+1Y
+1[
+b11 S
+b11 c
+1_
+0a
+1j
+b1 h
+b1 x
+1n
+0v
+0~
+0&"
+1.
+0,
+14
+02
+0:
+08
+1C
+1I
+0O
+1X
+0V
+1^
+0\
+0d
+1b
+1m
+0k
+1s
+0y
+0#"
+0)"
+0'"
+00
+06
+1;
+0E
+0K
+1P
+0Z
+0`
+1e
+0o
+0u
+1z
+1%"
+1+"
+b10 (
+b10 =
+b10 R
+b10 g
+b1 |
+b110 #
+b110 %
+#20
+1!
+1-"
+b10 }
+b10 ."
+1*"
+1'"
+b11 ("
+1i
+1a
+b1100 &
+b1100 {
+1T
+1v
+1:
+1O
+1d
+0b
+1y
+0/"
+0;
+0P
+0e
+0z
+10"
+b0 (
+b0 =
+b0 R
+b0 g
+b11 |
+b1100 #
+b1100 %
+#25

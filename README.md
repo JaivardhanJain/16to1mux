@@ -1,0 +1,2 @@
+# 16to1mux
+This repository contains a 16-to-1 multiplexer implemented in Verilog using four progressively refined design styles, demonstrating the transition from high-level behavioral modeling to a fully structural hardware description.  The design process follows an iterative and hierarchical refinement methodology, where each version increases structural detail while preserving functional correctness.
